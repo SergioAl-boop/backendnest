@@ -5,6 +5,7 @@ import { FoodModule } from './food/food.module';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { UsersModule } from './users/users.module';
 import { AuthModule } from './auth/auth/auth.module';
+import { CategoriesModule } from './categories/categories.module';
 
 @Module({
   imports: [FoodModule,
@@ -19,7 +20,8 @@ import { AuthModule } from './auth/auth/auth.module';
       synchronize: true,
     }),
     UsersModule,
-    AuthModule
+    AuthModule,
+    CategoriesModule
   ],
   controllers: [AppController],
   providers: [AppService],
